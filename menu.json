@@ -1,0 +1,54 @@
+
+{
+  "headline": "CineBro",
+  "menu": [
+    {
+      "label": "🎬 FILMES",
+      "data": {
+        "type": "pages",
+        "headline": "Filmes",
+        "items": []
+      }
+    },
+    {
+      "label": "📺 SÉRIES",
+      "data": {
+        "type": "pages",
+        "headline": "Séries",
+        "items": []
+      }
+    },
+    {
+      "label": "⚽ ESPORTES",
+      "data": {
+        "type": "pages",
+        "headline": "Esportes",
+        "items": []
+      }
+    },
+    {
+      "label": "📡 TV AO VIVO",
+      "data": {
+        "type": "pages",
+        "headline": "TV ao vivo",
+        "items": []
+      }
+    },
+    {
+      "label": "⭐ DESTAQUES",
+      "data": {
+        "type": "pages",
+        "headline": "Destaques",
+        "items": []
+      }
+    },
+    {
+      "label": "🚀 LANÇAMENTOS",
+      "data": {
+        "type": "pages",
+        "headline": "Lançamentos",
+        "items": []
+      }
+    }
+  ]
+}
