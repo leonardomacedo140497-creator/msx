@@ -1,42 +1,25 @@
 
 {
   "type": "pages",
-  "headline": "Comédias",
+  "headline": "CineBro - Comédias",
   "template": {
     "type": "separate",
-    "layout": "0,0,3,4",
+    "layout": "0,0,4,4",
     "color": "msx-glass",
-    "action": "panel:data",
-    "data": {
-      "pages": [
-        {
-          "items": [
-            {
-              "type": "separate",
-              "layout": "0,0,4,5",
-              "image": "{context:image}",
-              "label": "{context:title}",
-              "headline": "{context:synopsis}"
-            },
-            {
-              "type": "button",
-              "layout": "0,5,4,1",
-              "label": "ASSISTIR",
-              "icon": "play",
-              "action": "video:{context:video}"
-            }
-          ]
-        }
-      ]
-    }
+    "imageFiller": "cover"
   },
   "items": [
     {
-      "title": "Filme de comédia 1",
-      "label": "Filme de comédia 1",
-      "synopsis": "Sinopse do filme aparecerá aqui.",
-      "image": "URL_DA_CAPA",
-      "video": "URL_DO_VIDEO_MP4"
+      "label": "SEM SEGURANÇA NENHUMA",
+      "headline": "Comédia • Filme completo dublado em português",
+      "image": "https://img.youtube.com/vi/dqRT4V1jNNM/hqdefault.jpg",
+      "action": "link:https://www.youtube.com/watch?v=dqRT4V1jNNM"
+    },
+    {
+      "label": "TODOS MENOS VOCÊ",
+      "headline": "2023 • Comédia romântica • Sydney Sweeney e Glen Powell",
+      "image": "https://www.sonypictures.com.br/sites/brazil/files/2024-01/TMV_banners_1400x2100.jpg",
+      "action": "link:https://www.primevideo.com/-/pt/detail/0H4I7CO03CRITX3FMPIGV273AL?tr=br"
     }
   ]
 }
