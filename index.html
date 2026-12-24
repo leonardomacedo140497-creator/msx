@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineBro</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080b12;
+ color:#fff;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#101827;
+ padding:25px 20px;
+ border-bottom:2px solid #e50914;
+}
+.logo{
+ font-size:32px;
+ font-weight:bold;
+ color:#e50914;
+}
+.logo span{color:white}
+.subtitle{color:#9ca3af;font-size:13px;margin-top:5px}
+main{padding:22px}
+h2{font-size:19px;margin-bottom:15px}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:14px;
+}
+.item{
+ background:#151e2d;
+ border:1px solid #263449;
+ border-radius:12px;
+ padding:25px 10px;
+ text-align:center;
+ font-size:17px;
+ font-weight:bold;
+}
+.icon{font-size:30px;display:block;margin-bottom:12px}
+.banner{
+ background:linear-gradient(135deg,#a30012,#250811);
+ border-radius:14px;
+ padding:25px 18px;
+ margin-bottom:25px;
+}
+.banner h2{font-size:24px;margin:0 0 8px}
+.banner p{color:#eee;font-size:13px}
+footer{
+ text-align:center;
+ color:#64748b;
+ padding:30px 10px;
+ font-size:12px;
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">CINE<span>BRO</span></div>
+ <div class="subtitle">SEU CINEMA EM UM SÓ LUGAR</div>
+</header>
+
+<main>
+ <div class="banner">
+  <h2>Bem-vindo ao CineBro!</h2>
+  <p>Entre, escolha sua categoria e aproveite.</p>
+ </div>
+
+ <h2>EXPLORAR</h2>
+ <div class="grid">
+  <div class="item"><span class="icon">🎬</span>FILMES</div>
+  <div class="item"><span class="icon">📺</span>SÉRIES</div>
+  <div class="item"><span class="icon">⚽</span>ESPORTES</div>
+  <div class="item"><span class="icon">📡</span>TV AO VIVO</div>
+  <div class="item"><span class="icon">⭐</span>DESTAQUES</div>
+  <div class="item"><span class="icon">🍿</span>LANÇAMENTOS</div>
+ </div>
+</main>
+
+<footer>
+ CINEBRO © 2026 — MEDIA STATION X
+</footer>
+</body>
+</html>
