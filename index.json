@@ -1,0 +1,13 @@
+
+{
+  "type": "list",
+  "headline": "CineBro",
+  "background": "#080b12",
+  "items": [
+    {
+      "title": "Entrar no CineBro",
+      "action": "link",
+      "url": "https://leonardomacedo140497-creator.github.io/msx/"
+    }
+  ]
+}
