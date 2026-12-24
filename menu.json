@@ -7,7 +7,13 @@
       "data": {
         "type": "pages",
         "headline": "Filmes",
-        "items": []
+        "items": [
+          {
+            "label": "😂 COMÉDIA",
+            "action": "link",
+            "url": "https://leonardomacedo140497-creator.github.io/msx/comedia.json"
+          }
+        ]
       }
     },
     {
