@@ -1,0 +1,42 @@
+
+{
+  "type": "pages",
+  "headline": "Comédias",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,3,4",
+    "color": "msx-glass",
+    "action": "panel:data",
+    "data": {
+      "pages": [
+        {
+          "items": [
+            {
+              "type": "separate",
+              "layout": "0,0,4,5",
+              "image": "{context:image}",
+              "label": "{context:title}",
+              "headline": "{context:synopsis}"
+            },
+            {
+              "type": "button",
+              "layout": "0,5,4,1",
+              "label": "ASSISTIR",
+              "icon": "play",
+              "action": "video:{context:video}"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "title": "Filme de comédia 1",
+      "label": "Filme de comédia 1",
+      "synopsis": "Sinopse do filme aparecerá aqui.",
+      "image": "URL_DA_CAPA",
+      "video": "URL_DO_VIDEO_MP4"
+    }
+  ]
+}
